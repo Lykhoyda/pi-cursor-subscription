@@ -1,5 +1,15 @@
 # @lykhoyda/pi-cursor-subscription
 
+> [!WARNING]
+> **`@lykhoyda/pi-cursor-subscription` is deprecated and no longer maintained.** The package has been unpublished from npm.
+>
+> 1. **Uninstall the extension.** Run `pi remove npm:@lykhoyda/pi-cursor-subscription`, then restart Pi or run `/reload`.
+> 2. **Use Pi’s built-in Grok provider.** Run `/login xai` in Pi and choose **Sign in with SuperGrok or X Premium**. Enter the code Pi shows you on x.ai, complete sign-in, then pick a Grok model with `/model`. See [Pi’s SuperGrok and X Premium instructions](https://docs.pi.dev/latest/subscriptions#supergrok-or-x-premium).
+>
+> Pi also has built-in subscription sign-ins for Codex (`/login openai-codex`), GitHub Copilot (`/login github-copilot`), and Kimi Code (`/login kimi-coding`). See [Pi’s subscription guide](https://docs.pi.dev/latest/subscriptions).
+>
+> To keep using Cursor in your terminal, use the [official Cursor CLI](https://cursor.com/cli) (`cursor-agent` or `agent`).
+
 Use the models on your [Cursor](https://cursor.com) subscription inside the [Pi Coding Agent](https://github.com/earendil-works/pi/tree/main/packages/coding-agent). After you sign in, Pi can call Claude, GPT, Composer, Gemini, Grok, Kimi, and whatever else your Cursor account currently offers. No separate provider API key.
 
 This package registers a `cursor` provider. It is a fork of [`@rahularya01/pi-cursor`](https://github.com/Rahularya01/pi-cursor).
